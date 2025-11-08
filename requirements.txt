@@ -1,0 +1,10 @@
+jupyter
+langchain>=0.2.11
+pypdf>=4.2.0
+sentence-transformers>=3.0.1
+transformers>=4.44.2
+torch
+numpy
+pandas
+tqdm
+rank-bm25

@@ -1,0 +1,14 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Python envs
+.venv/
+env/
+venv/
+
+# Data & artifacts
+data/*.pdf
+vectorstore/
+outputs/
